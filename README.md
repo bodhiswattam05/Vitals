@@ -1,18 +1,20 @@
 # Vitals
 
-System health for your Mac, in the menu bar: processor, graphics, memory, network, power, battery, disk and fans, and which apps are using them.
+System health for your Mac, in the menu bar: processor, graphics, memory, network, power, battery and disk, and which apps are using them. It can also tidy your folders for you with simple file rules.
 
 ## Download
 
-**[Download Vitals 1.2](https://github.com/bodhiswattam05/Vitals/releases/download/v1.2/Vitals-1.2.dmg)**. Requires macOS 14 or later.
+**[Download Vitals 1.3](https://github.com/bodhiswattam05/Vitals/releases/download/v1.3/Vitals-1.3.dmg)**. Requires macOS 14 or later.
 
 Open the disk image and drag Vitals to Applications. Vitals is signed and notarized by Apple. It updates itself: new versions are offered automatically, or choose **Check for Updates…** in its menu.
 
 All versions: [Releases](https://github.com/bodhiswattam05/Vitals/releases)
 
-## What's new in Vitals 1.2
+## What's new in Vitals 1.3
 
-- **Fan control:** a new Fans section shows each fan's speed and the hottest processor and graphics temperatures. Allow Vitals once in Login Items to hold the fans at a speed you choose. They go back to automatic by themselves if Vitals quits, the Mac sleeps, or it gets too hot.
-- **Quit from any app list:** hover an app on the Memory, CPU, GPU, Network or Power screen to quit it, or right-click for Quit, Force Quit and Show.
-- **End single processes:** an app's page can now end one of its processes, including tools started from Terminal. Vitals asks first, and never offers to end parts of macOS.
-- **Battery health:** the Battery screen shows how much charge the battery holds now compared with when it was new, and its charge cycles out of the number it's rated for.
+- **Manage Files.** Write simple rules that tidy folders for you. For example: "When a file lands in Downloads and it's an installer, move it to Downloads › Installers and let me know."
+- Rules can check a file's kind (installer, image, video, document, archive, app), its extension, its name or its size, and then move, copy, rename, trash or open it, or send you a notification.
+- See exactly where each file would go before you turn a rule on, and file what's already in the folder with one click.
+- Activity lists everything that was filed, with **Undo** and **Show in Finder**.
+- Rules keep running while Vitals is in the menu bar, and files that arrive while Vitals is quit are handled the next time it opens.
+- The Fans tile on the main panel is now smaller, with Manage Files beside it.
