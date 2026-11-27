@@ -1,6 +1,6 @@
 # Vitals
 
-System health for your Mac, in the menu bar: processor, graphics, memory, network, power, battery and disk, and which apps are using them. It can also tidy your folders for you with simple file rules.
+System health for your Mac, in the menu bar: processor, graphics, memory, network, power, battery, disk and fans, and which apps are using them. It can also tidy your folders for you with simple file rules.
 
 ## Download
 
