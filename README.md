@@ -1,18 +1,18 @@
 # Vitals
 
-System health for your Mac, in the menu bar: processor, graphics, memory, network, power, battery, disk and fans, and which apps are using them. It can also tidy your folders for you with simple file rules.
+System health for your Mac, in the menu bar: processor, graphics, memory, network, power, battery, disk and fans, and which apps are using them. It can also tidy your folders with simple file rules and keep a history of what you copy.
 
 ## Download
 
-**[Download Vitals 1.4](https://github.com/bodhiswattam05/Vitals/releases/download/v1.4/Vitals-1.4.dmg)**. Requires macOS 14 or later.
+**[Download Vitals 1.5](https://github.com/bodhiswattam05/Vitals/releases/download/v1.5/Vitals-1.5.dmg)**. Requires macOS 14 or later.
 
 Open the disk image and drag Vitals to Applications. Vitals is signed and notarized by Apple. It updates itself: new versions are offered automatically, or choose **Check for Updates…** in its menu.
 
 All versions: [Releases](https://github.com/bodhiswattam05/Vitals/releases)
 
-## What's new in Vitals 1.4
+## What's new in Vitals 1.5
 
-- **Graphics in the menu bar:** choose Graphics under "Show next to the menu bar icon" to see your GPU use at a glance, for example "GPU 38%".
-- **A live menu bar icon:** the icon is now a gauge that fills with the reading you show next to it. With nothing chosen, it's the Vitals stethoscope.
-- **Uninstall Apps from the menu:** the Uninstaller now has its own item in the settings menu, so you no longer have to go through Disk to find it.
-- **What's New:** after an update, Vitals shows what changed. Open it again any time from the settings menu.
+- **Clipboard history.** Turn on "Save clipboard history" in the new Clipboard tile, and Vitals keeps the text, images and files you copy. It's off until you turn it on, and everything stays on your Mac.
+- **⇧⌘V opens your history in any app.** Search as you type, pick an entry with the arrow keys and Return or with ⌘1 to ⌘9, then paste it with ⌘V. You can choose a different shortcut.
+- **Pin and preview.** Pinned entries stay at the top and are never cleared. Preview long text and images before you copy them.
+- Copies that password managers mark as private are never saved.
