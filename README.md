@@ -4,15 +4,15 @@ System health for your Mac, in the menu bar: processor, graphics, memory, networ
 
 ## Download
 
-**[Download Vitals 1.5](https://github.com/bodhiswattam05/Vitals/releases/download/v1.5/Vitals-1.5.dmg)**. Requires macOS 14 or later.
+**[Download Vitals 1.6](https://github.com/bodhiswattam05/Vitals/releases/download/v1.6/Vitals-1.6.dmg)**. Requires macOS 14 or later.
 
 Open the disk image and drag Vitals to Applications. Vitals is signed and notarized by Apple. It updates itself: new versions are offered automatically, or choose **Check for Updates…** in its menu.
 
 All versions: [Releases](https://github.com/bodhiswattam05/Vitals/releases)
 
-## What's new in Vitals 1.5
+## What's new in Vitals 1.6
 
-- **Clipboard history.** Turn on "Save clipboard history" in the new Clipboard tile, and Vitals keeps the text, images and files you copy. It's off until you turn it on, and everything stays on your Mac.
-- **⇧⌘V opens your history in any app.** Search as you type, pick an entry with the arrow keys and Return or with ⌘1 to ⌘9, then paste it with ⌘V. You can choose a different shortcut.
-- **Pin and preview.** Pinned entries stay at the top and are never cleared. Preview long text and images before you copy them.
-- Copies that password managers mark as private are never saved.
+- **Paste after picking.** Turn it on in the Clipboard tile. Picking an entry from the history then pastes it into the app you were using. Vitals asks for Accessibility permission to do this.
+- **Keep awake and live readings together.** While Keep awake is on, the menu bar shows your reading and the time left side by side.
+- **No more duplicate images.** When an app copies the same picture again, the clipboard history keeps one entry.
+- **Easier to read on clear glass.** With Liquid Glass set to Clear, the panel dims what's behind it so text stays readable.
