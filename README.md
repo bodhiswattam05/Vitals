@@ -4,11 +4,17 @@ System health for your Mac, in the menu bar: processor, graphics, memory, networ
 
 ## Download
 
-**[Download Vitals 1.9](https://github.com/bodhiswattam05/Vitals/releases/download/v1.9/Vitals-1.9.dmg)**. Requires macOS 14 or later.
+**[Download Vitals 1.9.1](https://github.com/bodhiswattam05/Vitals/releases/download/v1.9.1/Vitals-1.9.1.dmg)**. Requires macOS 14 or later.
 
 Open the disk image and drag Vitals to Applications. Vitals is signed and notarized by Apple. It updates itself: new versions are offered automatically, or choose **Check for Updates…** in its menu.
 
 All versions: [Releases](https://github.com/bodhiswattam05/Vitals/releases)
+
+## What's new in Vitals 1.9.1
+
+- **Easier to read in light mode.** Every panel tile, warning text and the Fans badge now use colours that are easy to read on the light background.
+- **The same feel on every trackpad.** Trackpad edges now use the same finger distances on every trackpad, including Magic Trackpad and 16-inch MacBook Pro.
+- **Magic Mouse left alone.** A Magic Mouse is no longer mistaken for a trackpad.
 
 ## What's new in Vitals 1.9
 
