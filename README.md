@@ -4,25 +4,15 @@ System health for your Mac, in the menu bar: processor, graphics, memory, networ
 
 ## Download
 
-**[Download Vitals 1.8](https://github.com/bodhiswattam05/Vitals/releases/download/v1.8/Vitals-1.8.dmg)**. Requires macOS 14 or later.
+**[Download Vitals 1.9](https://github.com/bodhiswattam05/Vitals/releases/download/v1.9/Vitals-1.9.dmg)**. Requires macOS 14 or later.
 
 Open the disk image and drag Vitals to Applications. Vitals is signed and notarized by Apple. It updates itself: new versions are offered automatically, or choose **Check for Updates…** in its menu.
 
 All versions: [Releases](https://github.com/bodhiswattam05/Vitals/releases)
 
-## What's new in Vitals 1.8
+## What's new in Vitals 1.9
 
-**Trackpad edges**
-Slide a finger along the edge of your trackpad to change settings without opening a menu. The right edge sets the volume, the left edge sets screen brightness, and the top edge sets the keyboard light. Swipe along the bottom edge to skip tracks, and double-tap a corner to mute, lock the screen and more. You can choose how strong the haptic feedback feels.
-
-**Hide menu bar icons**
-Click the arrow in the menu bar to hide the icons to its left, and click it again to bring them back. Hold ⌘ and drag icons to choose which ones hide.
-
-**Keyboard light**
-Set your keyboard's backlight from a slider in the Vitals panel, or with ⌃⌥⌘↑ and ⌃⌥⌘↓.
-
-**Accessibility per app**
-On macOS 27.3 and later, Vitals asks for access only to the apps it needs to control.
-
-**Fixes**
-Pasting after picking from your clipboard history now works reliably in Safari, and deleting a Manage Files rule no longer crashes the app.
+- **Sliders stay in sync with your Mac.** The keyboard light, volume and brightness sliders now show the real level and follow changes from the keys, Control Center, the trackpad edges and automatic dimming.
+- **Display brightness and mute.** A new Display brightness slider sits in the menu bar window, and the output volume slider has a mute button.
+- **Clear the clipboard by period.** Remove items from the past day, week, month or year, or clear it all. Vitals tells you how many items go, and pinned items stay unless you choose to remove them.
+- **Choose what the menu bar window shows.** In Settings, pick its sections and drag them into the order you like.
